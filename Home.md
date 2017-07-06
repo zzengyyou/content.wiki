@@ -76,4 +76,4 @@
 二 通过用户手机号码和用户账户id和本场漫展产品id 查询用户已购买的本场漫展的相关门票
 
 下载app页面
-用于下载anroid和ios 主app
+用于下载anroid和ios 主app app上架
